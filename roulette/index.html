@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="pt" class="overflow-x-hidden">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ruleta Online | Casino Pause & Play</title>
+    <meta name="description" content="Ruleta Online en Pause and Play Casino. Ruleta europea, francesa, americana y en vivo con crupieres reales. Juega gratis en modo demo o con dinero real.">
+    <meta name="author" content="Pause and Play Casino">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:title" content="Ruleta Online | Pause and Play Casino">
+    <meta property="og:description" content="Ruleta Online en Pause and Play Casino. Ruleta europea, francesa, americana y en vivo con crupieres reales. Juega gratis en modo demo o con dinero real.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://casinopauseadnplay.com.es/roulette">
+
+    <link rel="canonical" href="https://casinopauseadnplay.com.es/roulette">
+    <link rel="icon" href="/assets/svg/site_icon.svg" type="image/svg+xml">
+
+    <script src="/assets/libs/tailwind.min.js"></script>
+    <script src="/assets/libs/gsap.min.js"></script>
+    <script src="/assets/libs/scrollTrigger.min.js"></script>
+    <script src="/assets/libs/swiper.min.js"></script>
+    <link rel="stylesheet" href="/assets/libs/swiper.min.css">
+
+
+    <script src="/assets/auth-s457jataa.js" defer></script>
+    <script src="/assets/global-w457aw57h.js" defer></script>
+    <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body class="text-white bg-[#050505]">
+
+<header class="header w-full p-8 grid grid-cols-3 max-xl:grid-cols-[1fr,_6fr,_4fr] items-center text-xl font-semibold uppercase">
+
+    <button id="mobileMenuBtn" class="xl:hidden flex flex-col w-6 h-6 justify-center items-center space-y-1">
+        <span class="w-6 h-0.5 bg-white block transition-all duration-300 origin-center"></span>
+        <span class="w-6 h-0.5 bg-white block transition-all duration-300 origin-center"></span>
+        <span class="w-6 h-0.5 bg-white block transition-all duration-300 origin-center"></span>
+    </button>
+
+    <a class="mr-auto" href="/">
+        <img class="h-12 max-xl:h-10" src="/assets/svg/pauseadnplay.svg" alt="pauseadnplay">
+    </a>
+
+    <nav class="header__nav max-xl:hidden mx-auto flex items-center justify-center gap-8">
+        <a class="hover:text-red-500 transition-colors duration-300" href="/slots">Slots</a>
+        <a class="hover:text-red-500 transition-colors duration-300" href="/roulette">Ruletas</a>
+        <a class="hover:text-red-500 transition-colors duration-300" href="/promo">Promociones</a>
+        <a class="hover:text-red-500 transition-colors duration-300" href="/locations">Locales</a>
+    </nav>
+
+    <button onclick="createSignUpModal()" class="header__auth hover:shadow-[3px_3px_0px_0px_#9C9C9C] hover:opacity-90 transition-all duration-300 ml-auto px-6 py-3 max-lg:p-2 bg-[#E51C39] rounded-full uppercase">Crear cuenta</button>
+</header>
+
+<div id="mobileMenu" class="fixed inset-0 bg-black/50 backdrop-blur-sm z-40 hidden xl:hidden opacity-0 pointer-events-none transition-opacity duration-300">
+        <button id="closeMenuBtn" class="absolute top-4 right-4 md:top-8 md:right-8 text-white text-4xl w-10 h-10 flex items-center justify-center">
+            ×
+        </button>
+
+        <div class="flex flex-col items-center justify-center h-full space-y-8 text-white text-3xl font-semibold uppercase">
+            <a href="/slots" class="hover:text-red-500 transition-colors duration-300 py-4 border-b border-red-500 w-96 text-center">Slots</a>
+            <a href="/roulette" class="hover:text-red-500 transition-colors duration-300 py-4 border-b border-red-500 w-96 text-center">Ruletas</a>
+            <a href="/promo" class="hover:text-red-500 transition-colors duration-300 py-4 border-b border-red-500 w-96 text-center">Promociones</a>
+            <a href="/locations" class="hover:text-red-500 transition-colors duration-300 py-4 border-b border-red-500 w-96 text-center">Locales</a>
+
+            <div class="mt-12 space-y-6 text-center">
+                <a href="/faq" class="block text-lg text-gray-300 hover:text-white transition-colors duration-300 py-2 border-b border-[#E5E5E5] w-96">FAQ</a>
+                <a href="/contact" class="block text-lg text-gray-300 hover:text-white transition-colors duration-300 py-2 border-b border-[#E5E5E5] w-96">Ayuda</a>
+            </div>
+
+        </div>
+    </div>
+
+<main class="my-16">
+    <section class="hero w-[96%] mx-auto space-y-2">
+        <div class="hero__wrapper grid items-center gap-6">
+            <div class="hero__main-container w-full h-full py-36 px-12 flex flex-col items-start max-lg:items-center gap-6 font-bold uppercase bg-cover bg-center bg-[url('../assets/banners/roulette/hero.avif')]">
+                <h1 class="hero__title lg:text-7xl md:text-5xl text-3xl bg-[#E51C39] py-10 px-16 rounded-full">Empieza ya</h1>
+            </div>
+        </div>
+    </section>
+
+    <section class="roulette w-[96%] mx-auto my-32">
+        <div class="w-full flex items-center justify-between gap-4 mb-6">
+            <h2 class="md:text-4xl text-2xl font-bold">Ruleta en vivo</h2>
+            <div class="flex gap-6">
+                <button class="swiper-button-prev-roulette w-14 h-14 rounded-full border border-[#E5E5E5] flex items-center justify-center hover:bg-[#E51C39] transition-colors">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+                    </svg>
+                </button>
+                <button class="swiper-button-next-roulette w-14 h-14 rounded-full border border-[#E5E5E5] flex items-center justify-center hover:bg-[#E51C39] transition-colors">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div class="topRouletteSwiper swiper w-full">
+            <div class="swiper-wrapper">
+                <div onclick="playGame(this)" data-image="../assets/banners/roulette/1.avif" class="top-roulette__card swiper-slide w-full">
+                    <div class="relative p-4 overflow-hidden group cursor-pointer w-full h-auto aspect-[29/18] bg-cover bg-[url('../assets/banners/roulette/1.avif')]">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all duration-300 flex items-center justify-center">
+                            <img class="h-12 mx-auto translate-y-4 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-300" src="/assets/svg/play_btn.svg" alt=">">
+                        </div>
+                    </div>
+                </div>
+                <div onclick="playGame(this)" data-image="../assets/banners/roulette/2.avif" class="top-roulette__card swiper-slide w-full">
+                    <div class="relative p-4 overflow-hidden group cursor-pointer w-full h-auto aspect-[29/18] bg-cover bg-[url('../assets/banners/roulette/2.avif')]">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all duration-300 flex items-center justify-center">
+                            <img class="h-12 mx-auto translate-y-4 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-300" src="/assets/svg/play_btn.svg" alt=">">
+                        </div>
+                    </div>
+                </div>
+                <div onclick="playGame(this)" data-image="../assets/banners/roulette/3.avif" class="top-roulette__card swiper-slide w-full">
+                    <div class="relative p-4 overflow-hidden group cursor-pointer w-full h-auto aspect-[29/18] bg-cover bg-[url('../assets/banners/roulette/3.avif')]">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all duration-300 flex items-center justify-center">
+                            <img class="h-12 mx-auto translate-y-4 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-300" src="/assets/svg/play_btn.svg" alt=">">
+                        </div>
+                    </div>
+                </div>
+                <div onclick="playGame(this)" data-image="../assets/banners/roulette/4.avif" class="top-roulette__card swiper-slide w-full">
+                    <div class="relative p-4 overflow-hidden group cursor-pointer w-full h-auto aspect-[29/18] bg-cover bg-[url('../assets/banners/roulette/4.avif')]">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all duration-300 flex items-center justify-center">
+                            <img class="h-12 mx-auto translate-y-4 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-300" src="/assets/svg/play_btn.svg" alt=">">
+                        </div>
+                    </div>
+                </div>
+                <div onclick="playGame(this)" data-image="../assets/banners/roulette/5.avif" class="top-roulette__card swiper-slide w-full">
+                    <div class="relative p-4 overflow-hidden group cursor-pointer w-full h-auto aspect-[29/18] bg-cover bg-[url('../assets/banners/roulette/5.avif')]">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all duration-300 flex items-center justify-center">
+                            <img class="h-12 mx-auto translate-y-4 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-300" src="/assets/svg/play_btn.svg" alt=">">
+                        </div>
+                    </div>
+                </div>
+                <div onclick="playGame(this)" data-image="../assets/banners/roulette/6.avif" class="top-roulette__card swiper-slide w-full">
+                    <div class="relative p-4 overflow-hidden group cursor-pointer w-full h-auto aspect-[29/18] bg-cover bg-[url('../assets/banners/roulette/6.avif')]">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all duration-300 flex items-center justify-center">
+                            <img class="h-12 mx-auto translate-y-4 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-300" src="/assets/svg/play_btn.svg" alt=">">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="roulette-geo w-[96%] mx-auto my-32">
+        <div class="w-full grid gap-4 mb-6">
+            <h2 class="md:text-4xl text-2xl font-bold">Juegos de Casino con Ruleta</h2>
+            <div class="my-4 h-[2px] w-56 bg-[#E51C39]"></div>
+            <p class="text-xl text-[#9C9C9C]">
+                Explora nuestra sección de Ruleta Online y disfruta de los juegos más destacados en un entorno emocionante y totalmente seguro.
+                <br>
+                La plataforma ofrece distintas versiones de ruleta para que vivas la experiencia real de un casino, sin salir de casa.
+            </p>
+        </div>
+
+        <div class="newRouletteGeoSwiper swiper w-full">
+            <div class="swiper-wrapper">
+                <a href="/locations" class="roulette-geo__card swiper-slide w-full">
+                    <div class="relative overflow-hidden group cursor-pointer w-full h-auto aspect-[43/30] bg-cover bg-[url('../assets/banners/roulette/geo/europea.avif')]">
+                        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 text-[#FFFFFF] whitespace-nowrap text-4xl font-bold rounded-full z-[1]">Ruleta Europea</div>
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all duration-300 flex items-center justify-center">
+                            <img class="h-12 mx-auto translate-y-4 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-300" src="/assets/svg/play_btn.svg" alt=">">
+                        </div>
+                    </div>
+                </a>
+                <a href="/locations" class="roulette-geo__card swiper-slide w-full">
+                    <div class="relative overflow-hidden group cursor-pointer w-full h-auto aspect-[43/30] bg-cover bg-[url('../assets/banners/roulette/geo/francesa.avif')]">
+                        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 text-[#FFFFFF] whitespace-nowrap text-4xl font-bold rounded-full z-[1]">Ruleta Francesa</div>
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all duration-300 flex items-center justify-center">
+                            <img class="h-12 mx-auto translate-y-4 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-300" src="/assets/svg/play_btn.svg" alt=">">
+                        </div>
+                    </div>
+                </a>
+                <a href="/locations" class="roulette-geo__card swiper-slide w-full">
+                    <div class="relative overflow-hidden group cursor-pointer w-full h-auto aspect-[43/30] bg-cover bg-[url('../assets/banners/roulette/geo/american.avif')]">
+                        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 text-[#FFFFFF] whitespace-nowrap text-4xl font-bold rounded-full z-[1]">Ruleta Americana</div>
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all duration-300 flex items-center justify-center">
+                            <img class="h-12 mx-auto translate-y-4 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-300" src="/assets/svg/play_btn.svg" alt=">">
+                        </div>
+                    </div>
+                </a>
+                <a href="/locations" class="roulette-geo__card swiper-slide w-full">
+                    <div class="relative overflow-hidden group cursor-pointer w-full h-auto aspect-[43/30] bg-cover bg-[url('../assets/banners/roulette/geo/en-vivo.avif')]">
+                        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 text-[#FFFFFF] whitespace-nowrap text-4xl font-bold rounded-full z-[1]">Ruleta en Vivo</div>
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all duration-300 flex items-center justify-center">
+                            <img class="h-12 mx-auto translate-y-4 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-300" src="/assets/svg/play_btn.svg" alt=">">
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+        <p class="text-xl text-[#9C9C9C] mt-6">
+            Disfruta de una amplia variedad de juegos de ruleta online, con diferentes versiones pensadas para adaptarse a todos los estilos de juego. Desde la ruleta europea hasta la americana, encontrarás fácilmente la mesa que mejor se ajuste a tus preferencias. Además de las opciones clásicas, también puedes optar por ruleta en vivo con crupieres reales, una modalidad que te permite vivir la experiencia del casino en tiempo real, interactuando con profesionales y sumergiéndote en un entorno más auténtico y dinámico.
+        </p>
+    </section>
+
+    <section class="all-roulette w-[96%] mx-auto my-32">
+        <div class="w-full flex items-center justify-between gap-4 mb-6">
+            <div class="w-full grid gap-4 mb-6">
+                <h2 class="md:text-4xl text-2xl font-bold">Ruleta en Vivo: Siente la Emoción del Juego Real</h2>
+                <div class="my-4 h-[2px] w-56 bg-[#E51C39]"></div>
+            </div>
+            <div class="flex gap-6">
+                <button class="swiper-button-prev-all-roulette w-14 h-14 rounded-full border border-[#E5E5E5] flex items-center justify-center hover:bg-[#E51C39] transition-colors">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+                    </svg>
+                </button>
+                <button class="swiper-button-next-all-roulette w-14 h-14 rounded-full border border-[#E5E5E5] flex items-center justify-center hover:bg-[#E51C39] transition-colors">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div class="allRouletteSwiper swiper w-full">
+            <div class="swiper-wrapper">
+                <div class="top-all-roulette__card swiper-slide w-full grid gap-4">
+                    <div onclick="playGame(this)" data-image="../assets/banners/roulette/1.avif" class="relative p-4 overflow-hidden group cursor-pointer w-full h-auto aspect-[29/18] bg-cover bg-[url('../assets/banners/roulette/1.avif')]">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all duration-300 flex items-center justify-center">
+                            <img class="h-12 mx-auto translate-y-4 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-300" src="/assets/svg/play_btn.svg" alt=">">
+                        </div>
+                    </div>
+                    <div onclick="playGame(this)" data-image="../assets/banners/roulette/7.avif" class="relative p-4 overflow-hidden group cursor-pointer w-full h-auto aspect-[29/18] bg-cover bg-[url('../assets/banners/roulette/7.avif')]">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all duration-300 flex items-center justify-center">
+                            <img class="h-12 mx-auto translate-y-4 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-300" src="/assets/svg/play_btn.svg" alt=">">
+                        </div>
+                    </div>
+                </div>
+                <div class="top-all-roulette__card swiper-slide w-full grid gap-4">
+                    <div onclick="playGame(this)" data-image="../assets/banners/roulette/2.avif" class="relative p-4 overflow-hidden group cursor-pointer w-full h-auto aspect-[29/18] bg-cover bg-[url('../assets/banners/roulette/2.avif')]">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all duration-300 flex items-center justify-center">
+                            <img class="h-12 mx-auto translate-y-4 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-300" src="/assets/svg/play_btn.svg" alt=">">
+                        </div>
+                    </div>
+                    <div onclick="playGame(this)" data-image="../assets/banners/roulette/8.avif" class="relative p-4 overflow-hidden group cursor-pointer w-full h-auto aspect-[29/18] bg-cover bg-[url('../assets/banners/roulette/8.avif')]">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all duration-300 flex items-center justify-center">
+                            <img class="h-12 mx-auto translate-y-4 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-300" src="/assets/svg/play_btn.svg" alt=">">
+                        </div>
+                    </div>
+                </div>
+                <div class="top-all-roulette__card swiper-slide w-full grid gap-4">
+                    <div onclick="playGame(this)" data-image="../assets/banners/roulette/3.avif" class="relative p-4 overflow-hidden group cursor-pointer w-full h-auto aspect-[29/18] bg-cover bg-[url('../assets/banners/roulette/3.avif')]">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all duration-300 flex items-center justify-center">
+                            <img class="h-12 mx-auto translate-y-4 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-300" src="/assets/svg/play_btn.svg" alt=">">
+                        </div>
+                    </div>
+                    <div onclick="playGame(this)" data-image="../assets/banners/roulette/9.avif" class="relative p-4 overflow-hidden group cursor-pointer w-full h-auto aspect-[29/18] bg-cover bg-[url('../assets/banners/roulette/9.avif')]">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all duration-300 flex items-center justify-center">
+                            <img class="h-12 mx-auto translate-y-4 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-300" src="/assets/svg/play_btn.svg" alt=">">
+                        </div>
+                    </div>
+                </div>
+                <div class="top-all-roulette__card swiper-slide w-full grid gap-4">
+                    <div onclick="playGame(this)" data-image="../assets/banners/roulette/4.avif" class="relative p-4 overflow-hidden group cursor-pointer w-full h-auto aspect-[29/18] bg-cover bg-[url('../assets/banners/roulette/4.avif')]">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all duration-300 flex items-center justify-center">
+                            <img class="h-12 mx-auto translate-y-4 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-300" src="/assets/svg/play_btn.svg" alt=">">
+                        </div>
+                    </div>
+                    <div onclick="playGame(this)" data-image="../assets/banners/roulette/10.avif" class="relative p-4 overflow-hidden group cursor-pointer w-full h-auto aspect-[29/18] bg-cover bg-[url('../assets/banners/roulette/10.avif')]">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all duration-300 flex items-center justify-center">
+                            <img class="h-12 mx-auto translate-y-4 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-300" src="/assets/svg/play_btn.svg" alt=">">
+                        </div>
+                    </div>
+                </div>
+                <div class="top-all-roulette__card swiper-slide w-full grid gap-4">
+                    <div onclick="playGame(this)" data-image="../assets/banners/roulette/5.avif" class="relative p-4 overflow-hidden group cursor-pointer w-full h-auto aspect-[29/18] bg-cover bg-[url('../assets/banners/roulette/5.avif')]">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all duration-300 flex items-center justify-center">
+                            <img class="h-12 mx-auto translate-y-4 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-300" src="/assets/svg/play_btn.svg" alt=">">
+                        </div>
+                    </div>
+                    <div onclick="playGame(this)" data-image="../assets/banners/roulette/11.avif" class="relative p-4 overflow-hidden group cursor-pointer w-full h-auto aspect-[29/18] bg-cover bg-[url('../assets/banners/roulette/11.avif')]">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all duration-300 flex items-center justify-center">
+                            <img class="h-12 mx-auto translate-y-4 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-300" src="/assets/svg/play_btn.svg" alt=">">
+                        </div>
+                    </div>
+                </div>
+                <div class="top-all-roulette__card swiper-slide w-full grid gap-4">
+                    <div onclick="playGame(this)" data-image="../assets/banners/roulette/6.avif" class="relative p-4 overflow-hidden group cursor-pointer w-full h-auto aspect-[29/18] bg-cover bg-[url('../assets/banners/roulette/6.avif')]">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all duration-300 flex items-center justify-center">
+                            <img class="h-12 mx-auto translate-y-4 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-300" src="/assets/svg/play_btn.svg" alt=">">
+                        </div>
+                    </div>
+                    <div onclick="playGame(this)" data-image="../assets/banners/roulette/12.avif" class="relative p-4 overflow-hidden group cursor-pointer w-full h-auto aspect-[29/18] bg-cover bg-[url('../assets/banners/roulette/12.avif')]">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all duration-300 flex items-center justify-center">
+                            <img class="h-12 mx-auto translate-y-4 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-300" src="/assets/svg/play_btn.svg" alt=">">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features w-[70%] max-lg:w-[96%] mx-auto my-32 space-y-10">
+        <div class="features__container w-full">
+            <h2 class="text-3xl font-semibold">¿Qué hace que esta plataforma ofrezca la mejor experiencia en tragaperras online?</h2>
+            <div class="my-4 h-[2px] w-56 bg-[#E51C39]"></div>
+            <p class="text-xl text-[#9C9C9C]">
+                Porque se apuesta por un entorno de juego seguro, confiable y centrado en la diversión. Con una amplia selección de modalidades de ruleta, cada partida se convierte en una experiencia única pensada para el disfrute.
+                <br>
+                El equipo de soporte está siempre disponible para garantizar una experiencia positiva y protegida. Además, se ofrecen múltiples métodos de pago, promociones exclusivas cada semana y la posibilidad de visitar establecimientos físicos reconocidos por su trayectoria en el sector del entretenimiento.
+            </p>
+        </div>
+        <ul class="grid xl:grid-cols-5 grid-cols-2 xl:gap-12 gap-6">
+            <li class="p-6 text-center text-xl space-y-8 border border-[#E5E5E5] grid items-center">
+                <img class="h-12 mx-auto" src="/assets/svg/features/withdraw.svg" alt="withdraw">
+                <p>Retiros al instante</p>
+            </li>
+            <li class="p-6 text-center text-xl space-y-8 border border-[#E5E5E5] grid items-center">
+                <img class="h-12 mx-auto" src="/assets/svg/features/credit-card.svg" alt="credit-card">
+                <p>Pagos variados</p>
+            </li>
+            <li class="p-6 text-center text-xl space-y-8 border border-[#E5E5E5] grid items-center">
+                <img class="h-12 mx-auto" src="/assets/svg/features/support.svg" alt="support">
+                <p>Soporte 24/7</p>
+            </li>
+            <li class="p-6 text-center text-xl space-y-8 border border-[#E5E5E5] grid items-center">
+                <img class="h-12 mx-auto" src="/assets/svg/features/gift.svg" alt="gift">
+                <p>Bonos únicos</p>
+            </li>
+            <li class="p-6 text-center text-xl space-y-8 border border-[#E5E5E5] grid items-center max-xl:col-span-2">
+                <img class="h-12 mx-auto" src="/assets/svg/features/home.svg" alt="home">
+                <p>Presencia física</p>
+            </li>
+        </ul>
+    </section>
+
+    <section class="features w-[70%] max-lg:w-[96%] mx-auto my-32 space-y-10">
+        <div class="features__container grid gap-6 w-full">
+            <h2 class="text-3xl font-semibold">¿Quieres probar la ruleta online gratis antes de apostar?</h2>
+            <div class="h-[2px] w-56 bg-[#E51C39]"></div>
+            <p class="text-xl text-[#9C9C9C]">
+                Aquí tienes la oportunidad de jugar en modo demo y explorar el mundo de la ruleta online sin compromiso. Podrás conocer las distintas modalidades, entender sus reglas y disfrutar de la experiencia de juego de forma gratuita, ideal para familiarizarte antes de pasar al juego con dinero real.
+            </p>
+            <button onclick="createSignUpModal()" class="features__auth hover:shadow-[3px_3px_0px_0px_#9C9C9C] hover:opacity-90 transition-all duration-300 mr-auto px-6 py-3 bg-[#E51C39] rounded-full text-xl font-semibold uppercase">Ruleta online gratis</button>
+        </div>
+    </section>
+</main>
+<section class="download w-[70%] max-lg:w-[96%] mx-auto my-16 space-y-10">
+    <h2 class="text-3xl font-semibold text-center">Descarga nuestra App</h2>
+
+    <div class="flex items-center justify-center gap-6">
+        <a class="hover:scale-[1.03] transition-scale duration-200" href="https://play.google.com/store/apps/details?id=com.gigagameonlinesa.app&pcampaignid=web_share" target="_blank">
+            <img class="w-auto h-16 object-contain" src="/assets/svg/google_play.svg" alt="google play">
+        </a>
+        <a class="hover:scale-[1.03] transition-scale duration-200" href="https://apps.apple.com/es/app/casino-pause-and-play/id6499124867?platform=ipad" target="_blank">
+            <img class="w-auto h-16 object-contain" src="/assets/svg/app_store.svg" alt="app store">
+        </a>
+    </div>
+</section>
+
+<footer class="footer bg-[#272727] py-16">
+    <div class="footer__container w-[96%] mx-auto flex flex-col items-center justify-between gap-6">
+        <nav class="footer__nav w-full text-xl font-semibold uppercase flex max-md:flex-col md:items-center justify-center gap-6">
+            <a class="hover:text-red-500 transition-colors duration-300" href="/privacy">Política de privacidad</a>
+            <a class="hover:text-red-500 transition-colors duration-300" href="/terms">Términos y Condiciones</a>
+            <a class="hover:text-red-500 transition-colors duration-300" href="/cookies">cookies</a>
+            <a class="hover:text-red-500 transition-colors duration-300" href="/faq">FAQ</a>
+            <a class="hover:text-red-500 transition-colors duration-300" href="/contact">ayuda</a>
+        </nav>
+        <div class="flex items-center justify-center gap-4">
+            <img class="h-10 object-contain" src="/assets/responsible/18+.svg" alt="18+">
+            <p>Juega con responsabilidad</p>
+        </div>
+        <p class="text-[#9C9C9C] text-center w-[70%] max-lg:w-[96%] mx-auto">Este sitio ofrece juegos regulados bajo licencia de la Dirección General de Ordenación del Juego, conforme a la Ley 13/2011, de 27 de mayo, de regulación del juego. El acceso está prohibido a menores de edad y a personas que, por voluntad propia o por resolución judicial, tengan restringido el acceso al juego.</p>
+
+        <div class="responsible__organisations p-6 bg-[#272727] flex flex-wrap items-center justify-around gap-4">
+            <a class="opacity-70 hover:opacity-100 transition duration-300" href="/responsible">
+                <img class="h-8" src="/assets/responsible/seguro.svg" alt="seguro">
+            </a>
+            <a class="opacity-70 hover:opacity-100 transition duration-300" href="https://www.ordenacionjuego.es/participantes-juego/juego-seguro/rgiaj">
+                <img class="h-8" src="/assets/responsible/auto-prohibicion.svg" alt="auto-prohibicion">
+            </a>
+            <a class="opacity-70 hover:opacity-100 transition duration-300" href="/responsible">
+                <img class="h-8" src="/assets/responsible/sin-diversion-no-hay-juego.svg" alt="sin-diversion-no-hay-juego">
+            </a>
+            <a class="opacity-70 hover:opacity-100 transition duration-300" href="https://www.ordenacionjuego.es/participantes-juego/juego-seguro">
+                <img class="h-8" src="/assets/responsible/juego-seguro.svg" alt="juego-seguro">
+            </a>
+            <a class="opacity-70 hover:opacity-100 transition duration-300" href="https://www.ordenacionjuego.es/participantes-juego/juego-autorizado">
+                <img class="h-8" src="/assets/responsible/juego-autorizado.svg" alt="juego-autorizado">
+            </a>
+        </div>
+
+        <p class="text-[#9C9C9C]">&copy; 2025 Reservados todos los derechos</p>
+    </div>
+</footer>
+
+<script defer>
+    // Swipers
+    const topRouletteSwiper = new Swiper('.topRouletteSwiper', {
+        slidesPerView: 2,
+        spaceBetween: 10,
+        navigation: {
+            nextEl: '.swiper-button-next-roulette',
+            prevEl: '.swiper-button-prev-roulette',
+        },
+        watchOverflow: true,
+        breakpoints: {
+            640: {
+                slidesPerView: 2,
+                spaceBetween: 12,
+            },
+            768: {
+                slidesPerView: 3,
+                spaceBetween: 14,
+            },
+            1024: {
+                slidesPerView: 4,
+                spaceBetween: 16,
+            },
+            1280: {
+                slidesPerView: 5,
+                spaceBetween: 16,
+            },
+            1536: {
+                slidesPerView: 6,
+                spaceBetween: 16,
+            }
+        },
+    });
+
+    const newRouletteGeoSwiper = new Swiper('.newRouletteGeoSwiper', {
+        slidesPerView: 1,
+        spaceBetween: 10,
+        watchOverflow: true,
+        breakpoints: {
+            640: {
+                slidesPerView: 1,
+                spaceBetween: 12,
+            },
+            768: {
+                slidesPerView: 2,
+                spaceBetween: 14,
+            },
+            1024: {
+                slidesPerView: 3,
+                spaceBetween: 16,
+            },
+            1280: {
+                slidesPerView: 4,
+                spaceBetween: 16,
+            },
+
+        },
+    });
+
+    const allRouletteSwiper = new Swiper('.allRouletteSwiper', {
+        slidesPerView: 2,
+        spaceBetween: 10,
+        navigation: {
+            nextEl: '.swiper-button-next-all-roulette',
+            prevEl: '.swiper-button-prev-all-roulette',
+        },
+        watchOverflow: true,
+        breakpoints: {
+            640: {
+                slidesPerView: 2,
+                spaceBetween: 12,
+            },
+            768: {
+                slidesPerView: 3,
+                spaceBetween: 14,
+            },
+            1024: {
+                slidesPerView: 4,
+                spaceBetween: 16,
+            },
+            1280: {
+                slidesPerView: 5,
+                spaceBetween: 16,
+            },
+            1536: {
+                slidesPerView: 6,
+                spaceBetween: 16,
+            }
+        },
+    });
+
+    // Swipers end
+</script>
+</body>
+</html>
